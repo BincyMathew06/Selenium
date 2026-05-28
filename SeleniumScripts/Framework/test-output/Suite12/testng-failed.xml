@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Suite12]" parallel="tests">
+  <listeners>
+    <listener class-name="utilities.ExtentReportUtility"/>
+  </listeners>
+  <test thread-count="5" name="Test12(failed)" parallel="tests">
+    <parameter name="os" value="mac"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.TC02_LoginTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="verify_login3"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.TC02_LoginTest -->
+      <class name="testCases.TC01_LoginTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="verify_login2"/>
+        </methods>
+      </class> <!-- testCases.TC01_LoginTest -->
+      <class name="testCases.TC004_LoginDataDrivenTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="verify_login1"/>
+        </methods>
+      </class> <!-- testCases.TC004_LoginDataDrivenTest -->
+    </classes>
+  </test> <!-- Test12(failed) -->
+</suite> <!-- Failed suite [Suite12] -->

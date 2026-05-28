@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.832" tests="5" skipped="0" failures="5" errors="0" timestamp="2025-05-08T07:32:38.827Z">
+<testcase classname="Feature to check Login Functionality" name="check Login is successfull with valid credentials" time="0.562">
+<failure type="java.io.FileNotFoundException" message="/Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)">
+<![CDATA[java.io.FileNotFoundException: /Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at java.io.FileInputStream.<init>(FileInputStream.java:93)
+	at java.io.FileReader.<init>(FileReader.java:58)
+	at StepDefenitions.loginSteps2.setup(loginSteps2.java:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user is on login page.................................................skipped
+When user enters username and password......................................skipped
+And clicks on login button..................................................skipped
+Then user is navigated to Home Page.........................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Feature to check Login Functionality" name="login data driven - #1.1" time="0.005">
+<failure type="java.io.FileNotFoundException" message="/Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)">
+<![CDATA[java.io.FileNotFoundException: /Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at java.io.FileInputStream.<init>(FileInputStream.java:93)
+	at java.io.FileReader.<init>(FileReader.java:58)
+	at StepDefenitions.loginSteps2.setup(loginSteps2.java:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+And user enters username as "Admin" and password as "admin123"..............skipped
+Then click login............................................................skipped
+And when user clicks on logout..............................................skipped
+Then close browser..........................................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Feature to check Login Functionality" name="login data driven - #1.2" time="0.003">
+<failure type="java.io.FileNotFoundException" message="/Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)">
+<![CDATA[java.io.FileNotFoundException: /Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at java.io.FileInputStream.<init>(FileInputStream.java:93)
+	at java.io.FileReader.<init>(FileReader.java:58)
+	at StepDefenitions.loginSteps2.setup(loginSteps2.java:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+And user enters username as "Admin" and password as "admin123"..............skipped
+Then click login............................................................skipped
+And when user clicks on logout..............................................skipped
+Then close browser..........................................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Feature to check Login Functionality" name="login data driven - #1.1" time="0.005">
+<failure type="java.io.FileNotFoundException" message="/Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)">
+<![CDATA[java.io.FileNotFoundException: /Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at java.io.FileInputStream.<init>(FileInputStream.java:93)
+	at java.io.FileReader.<init>(FileReader.java:58)
+	at StepDefenitions.loginSteps2.setup(loginSteps2.java:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+And user enters username as "Admin" and password as "admin123"..............skipped
+Then click login............................................................skipped
+And when user clicks on logout..............................................skipped
+Then close browser..........................................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Feature to check Login Functionality" name="login data driven - #1.2" time="0.004">
+<failure type="java.io.FileNotFoundException" message="/Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)">
+<![CDATA[java.io.FileNotFoundException: /Users/bincymathew/eclipse-workspace/CucumberProject/src/test/resources/config.properties (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method)
+	at java.io.FileInputStream.open(FileInputStream.java:195)
+	at java.io.FileInputStream.<init>(FileInputStream.java:138)
+	at java.io.FileInputStream.<init>(FileInputStream.java:93)
+	at java.io.FileReader.<init>(FileReader.java:58)
+	at StepDefenitions.loginSteps2.setup(loginSteps2.java:37)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+Given user launch chrome browser............................................skipped
+And user opens url "https://opensource-demo.orangehrmlive.com/".............skipped
+And user enters username as "Admin" and password as "admin123"..............skipped
+Then click login............................................................skipped
+And when user clicks on logout..............................................skipped
+Then close browser..........................................................skipped
+]]></system-out>
+</testcase>
+</testsuite>

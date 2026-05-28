@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="10" passed="10">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Command line suite" duration-ms="15268" started-at="2024-09-26T18:31:58 PDT" finished-at="2024-09-26T18:32:13 PDT">
+    <groups>
+      <group name="Regression">
+        <method signature="SignUpTest.signupByEmail()[pri:1, instance:testNG.SignUpTest@1efed156]" name="signupByEmail" class="testNG.SignUpTest"/>
+        <method signature="SignUpTest.signupByFacebook()[pri:2, instance:testNG.SignUpTest@1efed156]" name="signupByFacebook" class="testNG.SignUpTest"/>
+        <method signature="SignUpTest.signupByTwitter()[pri:2, instance:testNG.SignUpTest@1efed156]" name="signupByTwitter" class="testNG.SignUpTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test name="Command line test" duration-ms="15268" started-at="2024-09-26T18:31:58 PDT" finished-at="2024-09-26T18:32:13 PDT">
+      <class name="testNG.FirstTestCase">
+        <test-method status="PASS" signature="logout()[pri:-100, instance:testNG.FirstTestCase@3b084709]" name="logout" duration-ms="1" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method status="PASS" signature="login()[pri:50, instance:testNG.FirstTestCase@3b084709]" name="login" duration-ms="1" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method status="PASS" signature="openapp()[pri:50, instance:testNG.FirstTestCase@3b084709]" name="openapp" duration-ms="0" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openapp -->
+      </class> <!-- testNG.FirstTestCase -->
+      <class name="testNG.OrangeHRMTest">
+        <test-method status="PASS" signature="openapp()[pri:1, instance:testNG.OrangeHRMTest@6ebc05a6]" name="openapp" duration-ms="13279" started-at="2024-09-26T18:31:58 PDT" finished-at="2024-09-26T18:32:11 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openapp -->
+        <test-method status="PASS" signature="testLogo()[pri:2, instance:testNG.OrangeHRMTest@6ebc05a6]" name="testLogo" duration-ms="51" started-at="2024-09-26T18:32:11 PDT" finished-at="2024-09-26T18:32:11 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method status="PASS" signature="login()[pri:3, instance:testNG.OrangeHRMTest@6ebc05a6]" name="login" duration-ms="1735" started-at="2024-09-26T18:32:11 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method status="PASS" signature="logout()[pri:4, instance:testNG.OrangeHRMTest@6ebc05a6]" name="logout" duration-ms="140" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- testNG.OrangeHRMTest -->
+      <class name="testNG.SignUpTest">
+        <test-method status="PASS" signature="signupByEmail()[pri:1, instance:testNG.SignUpTest@1efed156]" name="signupByEmail" duration-ms="0" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupByEmail -->
+        <test-method status="PASS" signature="signupByFacebook()[pri:2, instance:testNG.SignUpTest@1efed156]" name="signupByFacebook" duration-ms="0" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupByFacebook -->
+        <test-method status="PASS" signature="signupByTwitter()[pri:2, instance:testNG.SignUpTest@1efed156]" name="signupByTwitter" duration-ms="0" started-at="2024-09-26T18:32:13 PDT" finished-at="2024-09-26T18:32:13 PDT">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupByTwitter -->
+      </class> <!-- testNG.SignUpTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>
